@@ -6,7 +6,10 @@ int main()
 {
     int l9a;
     int i;
+    char history[50][50];
     char pause[]="7dk tma";
+
+
     const char mote_negatifs[3][40]={
         "m3asab",
         "3yan",
@@ -38,10 +41,12 @@ int main()
         };
         char msg[50];
         srand(time(NULL));
+         printf("3afak dkhl bach kat7s lyoum  dyawlk : ");
+          fgets(msg,50,stdin);
         do {
                 l9a=0;
-    printf("3afak dkhl bach kat7s lyoum  dyawlk : ");
-    fgets(msg,50,stdin);
+
+
     msg[strcspn(msg, "\n")]= '\0';
        for (i = 0; i < 3; i++) {
         if (strstr(msg, mote_negatifs[i]) != NULL) {
@@ -53,6 +58,8 @@ int main()
     if (!l9a) {
         for ( i = 0; i < 3; i++) {
             if (strstr(msg, mote_positifs[i]) != NULL) {
+
+
                 printf("%s\n", reponses_positifs[rand() % 3]);
                 l9a = 1;
                 break;
